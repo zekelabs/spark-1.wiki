@@ -6,7 +6,7 @@
 * Mahout 
 * Introducing Spark - Why, What, Where & Future
 
-###RDD - 4 hours
+### RDD - 6 hours
 * RDD Basics
 * Creating RDDs
 * RDD Operations
@@ -29,21 +29,19 @@
 * Determining an RDD’s Partitioner
 * Operations That Benefit from Partitioning
 * Operations That Affect Partitioning
-* Custom Partitioners
 
-###Spark SQL - 8 hours
+
+###Spark SQL - 6 hours
 * File Formats
 * Text Files
 * JSON
 * Comma-Separated Values and Tab-Separated Values
 * SequenceFiles
 * Object Files
-* Hadoop Input and Output Formats
 * HDFS
 * Structured Data with Spark SQL
 * Apache Hive
 * JSON
-* Databases
 * SparkSession 
 * DataFrame 
 * Column 
