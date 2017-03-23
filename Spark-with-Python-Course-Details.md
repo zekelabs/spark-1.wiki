@@ -1,4 +1,4 @@
-##Course Details 
+## Course Details 
 ### Introducing Big Data Technologies - 4 hours
 * Big Data
 * Hadoop - HDFS, MapReduce, YARN
