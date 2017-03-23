@@ -15,7 +15,6 @@
 * Lazy Evaluation
 * Passing Functions to Spark
 * Common Transformations and Actions
-* Basic RDDs
 * Converting Between RDD Types
 * Persistence (Caching)
 * Creating Pair RDDs
@@ -29,7 +28,6 @@
 * Determining an RDD’s Partitioner
 * Operations That Benefit from Partitioning
 * Operations That Affect Partitioning
-
 
 ###Spark SQL - 6 hours
 * File Formats
